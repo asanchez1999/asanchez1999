@@ -12,7 +12,7 @@
 
 <!-- BOTONES DE CONTACTO -->
 <div align="center">
-  <a href="www.linkedin.com/in/alfredo-sanchez-chaves-9732a3259" target="_blank">
+  <a href="https://www.linkedin.com/in/alfredo-sanchez-chaves-9732a3259" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sanchezalfredo590@gmail.com">
